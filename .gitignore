@@ -1,0 +1,15 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# PyInstaller 构建产物
+build/
+dist/
+*.spec.bak
+
+# 本地配置（可能含 API Key，提交示例文件即可）
+config.json
+
+# 系统文件
+.DS_Store
+*.log

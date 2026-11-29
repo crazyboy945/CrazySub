@@ -1,0 +1,5 @@
+faster-whisper>=1.0.0
+requests>=2.28.0
+# PyAV 19 移除了 av.open() 的 metadata_errors 参数，但 faster-whisper 1.2.1 仍在使用它，
+# 会导致解码音频时抛出: TypeError: open() got an unexpected keyword argument 'metadata_errors'
+av<19

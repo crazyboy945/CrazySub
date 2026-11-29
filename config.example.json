@@ -1,0 +1,40 @@
+{
+  "whisper_model": "medium",
+  "device": "cpu",
+  "compute_type": "int8",
+  "source_language": "auto",
+  "target_language": "zh-CN",
+  "glossary": "",
+  "output_mode": "bilingual",
+  "enable_translation": true,
+  "vad_filter": true,
+  "prefer_embedded_subtitle": true,
+  "output_dir": "",
+  "active_model_id": "ollama-hy-mt2",
+  "models": [
+    {
+      "id": "ollama-hy-mt2",
+      "name": "本地 Ollama · hy-mt2:1.8b",
+      "type": "ollama",
+      "url": "http://127.0.0.1:11434",
+      "model": "maternion/hy-mt2:1.8b",
+      "api_key": "",
+      "batch_size": 20,
+      "temperature": 0.2,
+      "num_ctx": 4096,
+      "timeout": 180
+    },
+    {
+      "id": "openai-example",
+      "name": "OpenAI 兼容 API（示例，请修改）",
+      "type": "openai",
+      "url": "https://api.openai.com/v1",
+      "model": "gpt-4o-mini",
+      "api_key": "",
+      "batch_size": 20,
+      "temperature": 0.2,
+      "num_ctx": 4096,
+      "timeout": 180
+    }
+  ]
+}
